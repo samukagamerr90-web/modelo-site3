@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeSpecter — Sites Profissionais & Cursos</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{
+      font-family:'Segoe UI',Roboto,Arial,sans-serif;
+      background:linear-gradient(120deg,#0f0f0f,#1a1a2e,#16213e,#350060,#0096ff);
+      background-size:400% 400%;animation:gradientShift 20s ease infinite;
+      color:#fff;overflow-x:hidden;
+    }
+    @keyframes gradientShift{
+      0%{background-position:0% 50%}
+      50%{background-position:100% 50%}
+      100%{background-position:0% 50%}
+    }
+    header{position:sticky;top:0;z-index:100;
+      backdrop-filter:blur(12px);background:rgba(0,0,0,0.6);
+      padding:14px 24px;display:flex;justify-content:space-between;align-items:center}
+    header h1{font-size:1.5rem;color:#00f7ff;text-shadow:0 0 8px #00f7ff}
+    nav a{margin-left:20px;text-decoration:none;color:#fff;font-weight:600;transition:.3s}
+    nav a:hover,nav a:focus{color:#00f7ff;outline:none}
+
+    .hero{text-align:center;padding:80px 20px}
+    .hero h2{font-size:2.6rem;margin-bottom:20px;text-shadow:0 0 15px rgba(0,247,255,.7)}
+    .hero p{font-size:1.2rem;max-width:700px;margin:0 auto 30px}
+    .btn{
+      display:inline-block;background:linear-gradient(90deg,#00f7ff,#ff00ff);
+      color:#fff;padding:14px 28px;margin:10px;border-radius:30px;font-weight:700;
+      text-decoration:none;transition:.3s;
+    }
+    .btn:hover,.btn:focus{transform:scale(1.07);box-shadow:0 0 20px #00f7ff,0 0 30px #ff00ff}
+
+    section{padding:60px 20px;text-align:center}
+    section h2{font-size:2rem;margin-bottom:20px}
+    section p{max-width:750px;margin:0 auto 20px}
+
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin-top:30px}
+    .card{background:rgba(255,255,255,0.08);border-radius:16px;padding:24px;
+      box-shadow:0 8px 22px rgba(0,0,0,0.4);backdrop-filter:blur(6px);transition:.3s}
+    .card:hover{transform:translateY(-8px);box-shadow:0 14px 40px rgba(0,0,0,0.6)}
+    .card h3{color:#00f7ff;margin-bottom:12px}
+    .price{font-size:1.8rem;font-weight:800;margin:10px 0;color:#fff}
+    .features{list-style:none;padding:0}
+    .features li{margin:6px 0}
+
+    .contact-info a{display:block;color:#fff;text-decoration:none;margin:8px 0;font-weight:600}
+    .contact-info a:hover{color:#00f7ff}
+    footer{text-align:center;padding:20px;font-size:.9rem;color:#aaa}
+
+    /* Chat */
+    .chat-btn{
+      position:fixed;bottom:20px;right:20px;width:60px;height:60px;border-radius:50%;
+      background:linear-gradient(135deg,#00f7ff,#ff00ff);
+      box-shadow:0 0 15px rgba(0,0,0,.6);
+      cursor:pointer;font-size:28px;color:#fff;
+      display:flex;align-items:center;justify-content:center;z-index:200;transition:.3s;
+    }
+    .chat-btn:hover{transform:scale(1.1)}
+
+    .chat-box{
+      position:fixed;bottom:90px;right:20px;width:300px;
+      background:#1a1a2e;color:#fff;border-radius:16px;
+      box-shadow:0 0 25px rgba(0,0,0,.7);
+      display:none;flex-direction:column;overflow:hidden;z-index:200;
+    }
+    .chat-header{background:linear-gradient(90deg,#00f7ff,#ff00ff);padding:12px;text-align:center;font-weight:700}
+    .chat-links{display:flex;flex-direction:column;padding:20px}
+    .chat-links a{
+      margin:8px 0;padding:10px;border-radius:10px;text-decoration:none;text-align:center;
+      font-weight:600;color:#fff;transition:.3s
+    }
+    .chat-links a.whatsapp{background:#25D366}
+    .chat-links a.discord{background:#5865F2}
+    .chat-links a.email{background:#ff5722}
+    .chat-links a:hover{opacity:.8}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>CodeSpecter</h1>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#planos">Planos</a>
+      <a href="#curso">Curso</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="inicio">
+    <h2>Sites Profissionais — Preços Justos</h2>
+    <p>Criação de sites modernos, responsivos e com design marcante. Agora também com curso exclusivo de programação.</p>
+    <a href="#planos" class="btn">Ver Planos</a>
+    <a href="#curso" class="btn">Curso de Sites</a>
+  </section>
+
+  <section id="sobre">
+    <h2>Sobre Nós</h2>
+    <p>Entregamos sites que unem performance, estilo e acessibilidade. Também ajudamos você a aprender com nosso curso completo de criação de sites.</p>
+  </section>
+
+  <section id="planos">
+    <h2>Planos de Sites</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Landing Page</h3>
+        <div class="price">R$ 200</div>
+        <ul class="features">
+          <li>1 página</li><li>Responsivo</li><li>Entrega em 3 dias</li>
+        </ul>
+        <a href="#contato" class="btn">Contratar</a>
+      </div>
+      <div class="card">
+        <h3>Site Profissional</h3>
+        <div class="price">R$ 600</div>
+        <ul class="features">
+          <li>Até 5 páginas</li><li>SEO básico</li><li>Entrega em 10 dias</li>
+        </ul>
+        <a href="#contato" class="btn">Contratar</a>
+      </div>
+      <div class="card">
+        <h3>Loja Simples</h3>
+        <div class="price">R$ 1200</div>
+        <ul class="features">
+          <li>Catálogo</li><li>Checkout Pix</li><li>Entrega em 20 dias</li>
+        </ul>
+        <a href="#contato" class="btn">Contratar</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="curso">
+    <h2>Curso de Criação de Sites</h2>
+    <p>Aprenda do zero a criar sites profissionais como este. Com aulas práticas, suporte e projetos reais.</p>
+    <div class="card" style="max-width:400px;margin:20px auto;">
+      <h3>Curso Completo</h3>
+      <div class="price">R$ 300</div>
+      <ul class="features">
+        <li>Aulas passo a passo</li>
+        <li>Certificado digital</li>
+        <li>Suporte direto</li>
+      </ul>
+      <a href="#contato" class="btn">Inscreva-se</a>
+    </div>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <div class="contact-info">
+      <a href="mailto:samukagamerr90@gmail.com">📧 Email</a>
+      <a href="https://wa.me/5583996033420" target="_blank">💬 WhatsApp</a>
+      <a href="https://discord.com/users/comarugoat" target="_blank">🎮 Discord</a>
+    </div>
+  </section>
+
+  <footer>
+    © <span id="year"></span> CodeSpecter — Todos os direitos reservados
+  </footer>
+
+  <!-- Chat Flutuante -->
+  <button class="chat-btn" aria-label="Abrir chat de suporte">💬</button>
+  <div class="chat-box" id="chatBox">
+    <div class="chat-header">Suporte Rápido</div>
+    <div class="chat-links">
+      <a href="https://wa.me/5583996033420" target="_blank" class="whatsapp">WhatsApp</a>
+      <a href="https://discord.com/users/comarugoat" target="_blank" class="discord">Discord</a>
+      <a href="mailto:samukagamerr90@gmail.com" class="email">Email</a>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const chatBtn=document.querySelector(".chat-btn");
+    const chatBox=document.getElementById("chatBox");
+
+    chatBtn.addEventListener("click",()=>{
+      chatBox.style.display = chatBox.style.display==="flex" ? "none" : "flex";
+    });
+  </script>
+</body>
+</html>
